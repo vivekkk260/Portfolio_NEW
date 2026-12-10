@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="styles.css">
+
+   <title>Responsive portfolio website Vivek</title>
+</head>
+
+<body>
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="#" class="nav__logo">Vivek</a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li>
+                  <a href="#home" class="nav__link active-link">Home</a>
+               </li>
+
+               <li>
+                  <a href="#about" class="nav__link">About</a>
+               </li>
+
+               <li>
+                  <a href="#projects" class="nav__link">Projects</a>
+               </li>
+
+               <li>
+                  <a href="#services" class="nav__link">Achievements</a>
+               </li>
+
+               <li>
+                  <a href="#contact" class="nav__link">Contact</a>
+               </li>
+
+            </ul>
+            <!-- Close button-->
+            <div class="nav__close" id="nav-close">
+               <i class="ri-close-large-line"></i>
+            </div>
+         </div>
+         <!-- Toggle menu-->
+         <div class="nav__toggle" id="nav-toggle">
+            <i class="ri-menu-line"></i>
+         </div>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+         <div class="home__container container grid">
+            <div class="home__content">
+               <div class="home__image">
+                  <img src="home1.png" alt="image" class="home__img">
+               </div>
+
+               <div class="home__social">
+                  <a href="https://www.linkedin.com/in/vivek-prajapati27/" target="_blank" class="home__link">
+                     <i class="ri-linkedin-box-fill"></i>
+                  </a>
+
+                  <a href="https://github.com/vivekkk260" target="_blank" class="home__link">
+                     <i class="ri-github-fill"></i>
+                  </a>
+
+                  <a href="https://www.instagram.com/vinesh_niburani" target="_blank" class="home__link">
+                     <i class="ri-instagram-fill"></i>
+                  </a>
+               </div>
+            </div>
+
+            <div class="home__data grid">
+               <p class="home__subtitle">
+                  <!-- Insert the professions into the js file (HOME TYPED JS), then save. -->
+                  Hi, I'm a <span id="home-typed"></span>
+               </p>
+
+               <h1 class="home__title">Vivek Prajapati</h1>
+
+               <p class="home__description">
+                  Data Analytics & Web Development Enthusiast
+                  passionate about turning data into meaningful insights
+                  and ideas into reality.
+                  I enjoy exploring data, identifying trends,
+                  and creating interactive visualizations.
+               </p>
+
+               <div class="home__buttons">
+                  <a href="Vivek-Cv.pdf" download="" target="_blank" class="button">Download CV</a>
+                  <a href="#projects" class="button button__ghost">Projects</a>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+         <div class="about__container container grid">
+            <div class="about__content">
+               <div class="about__data">
+                  <h2 class="section__title">About Me</h2>
+
+                  <p class="about__description">
+                     I'm a 3rd-year AI & Data Science student who 
+                     can't leave a hard problem alone. I train models, 
+                     wrangle data, and build the interfaces that make both usable.
+                      I move fast, learn faster, and aim to build AI that is useful, 
+                      not just impressive.
+                  </p>
+
+                  <a href="#contact" class="button button__ghost">Contact Me</a>
+               </div>
+               <div class="about__skills">
+                  <h3 class="about__subtitle">
+                     <i class="ri-bookmark-3-fill"></i>
+                     <span>Skills</span>
+                  </h3>
+
+                  <ul class="about__items">
+                     <li class="about__item">HTML</li>
+                     <li class="about__item">CSS</li>
+                     <li class="about__item">JavaScript</li>
+                     <li class="about__item">Python</li>
+                     <li class="about__item">SQL</li>
+                     <li class="about__item">Power BI</li>
+                     <li class="about__item">Data Visualization</li>
+                     <li class="about__item">Problem Solving</li>
+                     <li class="about__item">Git</li>
+                     <li class="about__item">GitHub</li>
+                  </ul>
+               </div>
+            </div>
+
+            <div class="about__image">
+               <img src="home2.jpeg.png" alt="image" class="about__img">
+            </div>
+         </div>
+      </section>
+
+      <!--==================== PROJECTS ====================-->
+      <section class="projects section" id="projects">
+         <h2 class="section__title">Projects</h2>
+
+         <div class="projects__container container grid">
+            <article class="projects__card">
+               <img src="project-1.png" alt="image" class="projects__img">
+
+               <div class="projects__data">
+                  <h3 class="projects__title">Travel Website</h3>
+                     <p class="projects__description">Creation, design and development of a website for a user.</p>
+                        <a href="#" target="_blank" class="button button__ghost">View Projects</a>
+               </div>
+            </article>
+
+            <article class="projects__card">
+               <img src="project-2.png" alt="image" class="projects__img">
+
+               <div class="projects__data">
+                  <h3 class="projects__title">Gym Website</h3>
+                     <p class="projects__description">Creation, design and development of a website for a user.</p>
+                        <a href="#" target="_blank" class="button button__ghost">View Projects</a>
+               </div>
+            </article>
+
+            <article class="projects__card">
+               <img src="project-3.png" alt="image" class="projects__img">
+
+               <div class="projects__data">
+                  <h3 class="projects__title">Coffee Website</h3>
+                     <p class="projects__description">Creation, design and development of a website for a user.</p>
+                        <a href="#" target="_blank" class="button button__ghost">View Projects</a>
+               </div>
+            </article>
+
+            <article class="projects__card">
+               <img src="project-4.png" alt="image" class="projects__img">
+
+               <div class="projects__data">
+                  <h3 class="projects__title">Business Design</h3>
+                     <p class="projects__description">Creation, design and development of a website for a user.</p>
+                        <a href="#" target="_blank" class="button button__ghost">View Projects</a>
+               </div>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== ACHIEVEMENTS ====================-->
+      <section class="services section" id="services">
+            <h2 class="section__title"> 
+                <span>Achievements</span>
+            </h2>
+
+            <div class="services__container container grid">
+                <article class="services__card">
+                    <div class="services__border"></div>
+
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-html5-line"></i>
+                            <i class="ri-css3-line"></i>
+                        </div>
+
+                        <h2 class="services__title">HTML & CSS</h2>
+
+                        <p class="services__description">
+                          <img src="html&css.png" alt="HTML and CSS certificate, IT Specialist (Certiport)">
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-award-line"></i>
+                        </div>
+
+                        <h2 class="services__title">Python</h2>
+
+                        <p class="services__description">
+                          <img src="python.png" alt="Python certificate, IBM Developer Skills Network">
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-award-line"></i>
+                        </div>
+
+                        <h2 class="services__title">JavaScript</h2>
+
+                        <p class="services__description">
+                          <img src="js.png" alt="JavaScript certificate, IT Specialist (Certiport)">
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-cloud-line"></i>
+                        </div>
+
+                        <h2 class="services__title">AWS Cloud Foundations</h2>
+
+                        <p class="services__description">
+                          <img src="aws-foundation.png" alt="AWS Academy Graduate, Cloud Foundations training badge (20 hours)">
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-cloud-line"></i>
+                        </div>
+
+                        <h2 class="services__title">AWS Cloud Practitioner Essentials</h2>
+
+                        <p class="services__description">
+                          <img src="aws-practitioner.png" alt="AWS Cloud Practitioner Essentials completion certificate, AWS Skill Builder">
+                        </p>
+                    </div>
+                </article>
+
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-bar-chart-box-line"></i>
+                        </div>
+
+                        <h2 class="services__title">Statistics 101</h2>
+
+                        <p class="services__description">
+                          <img src="statistics101.png" alt="Statistics 101 certificate, IBM Developer Skills Network">
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+         <h2 class="section__title">Contact Me</h2>
+
+         <div class="contact__container container grid">
+            <form action="" class="contact__form grid" id="contact-form">
+                  <input type="text" placeholder="Name" name="user_name" required class="contact__input">
+                  <input type="email" placeholder="Email" name="user_email" required class="contact__input">
+                  <textarea placeholder="Message" name="user_message"  required class="contact__input contact__area"></textarea>
+
+                  <button type="submit" class="button">Send Message</button>
+
+                  <p class="contact__message" id="contact-message"></p>
+            </form>  
+
+            <div class="contact__content grid">
+               <div class="contact__data grid">
+                  <address class="contact__address">
+                     <i class="ri-mail-fill"></i>
+                     <span>vivekprajapati270206@gmail.com</span>
+                  </address>
+
+                  
+
+                  <address class="contact__address">
+                     <i class="ri-map-pin-user-fill"></i>
+                     <span>Thane, Mumbai</span>
+                  </address>
+
+                  <address class="contact__address">
+                     <i class="ri-time-fill"></i>
+                     <span>Available: Mon-Fri, 9AM-6PM</span>
+                  </address>
+               </div>
+
+               <div class="contact__social">
+                  <a href="https://api.whatsapp.com/send?phone=919004657651&text=Hello,%20more%20information!" target="_blank" class="contact__link">
+                     <i class="ri-whatsapp-fill"></i>
+                  </a>
+
+                  <a href="https://m.me/vickyyy.p27" target="_blank" class="contact__link">
+                     <i class="ri-messenger-fill"></i>
+                  </a>
+
+                  <a href="https://t.me/vivekkk_p" target="_blank" class="contact__link">
+                     <i class="ri-telegram-2-fill"></i>
+                  </a>
+               </div>
+
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <a href="#" class="footer__logo">Vivek</a>
+
+         <div class="footer__links">
+            <a href="#home" class="footer__link">Home</a>
+
+            <a href="#about" class="footer__link">About</a>
+
+            <a href="#projects" class="footer__link">Projects</a>
+         </div>
+
+         <div class="footer__social">
+            <a href="https://www.facebook.com/vickyyy.p27" target="_blank" class="footer__social-link">
+               <i class="ri-facebook-circle-fill"></i>
+            </a>
+
+            <a href="https://www.instagram.com/vinesh_niburani" target="_blank" class="footer__social-link">
+               <i class="ri-instagram-fill"></i>
+            </a>
+
+            <a href="https://x.com/vp27022006" target="_blank" class="footer__social-link">
+               <i class="ri-twitter-x-fill"></i>
+            </a>
+
+            
+         </div>
+      </div>
+
+      <span class="footer__copy">
+         &#169; 2026 Vivek Prajapati. Built with caffeine and curiosity.
+      </span>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== SCROLLREVEAL ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+
+   <!--=============== TYPED JS ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/3.0.0/typed.umd.min.js"></script>
+
+   <!--=============== EMAIL JS ===============-->
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="main.js"></script>
+</body>
+
+</html>
